@@ -29,6 +29,15 @@ export const summary = [
   'Hands-on with GenAI: fine-tuned Mistral 7B with QLoRA, built a Whisper + Gemini transcription app, and designed and shipped Sous-e, a full iOS/Android product, using Claude Code as an engineering partner.',
 ];
 
+export const heroSkills = [
+  { icon: 'db', title: 'Azure data engineering', text: 'Data Factory pipelines and Databricks notebooks that replace manual data prep.', tags: ['ADF', 'Databricks', 'SQL'] },
+  { icon: 'chart', title: 'BI & dashboards', text: 'Interactive reporting for insurance and finance leadership.', tags: ['Power BI', 'Cognos', 'Excel'] },
+  { icon: 'spark', title: 'GenAI & LLMs', text: 'Fine-tuned Mistral 7B with QLoRA, and built Whisper and Gemini pipelines.', tags: ['QLoRA', 'Gemini', 'Claude Code'] },
+  { icon: 'code', title: 'Automation', text: 'Python, SQL and VBA tooling that saves 9,800+ hours a year.', tags: ['Python', 'VBA', 'SQL'] },
+  { icon: 'shield', title: 'Insurance domain', text: 'Lloyd’s market, Tax BDX processing and financial-analytics transitions.', tags: ['Lloyd’s', 'BDX', 'Finance'] },
+  { icon: 'people', title: 'Team leadership', text: 'Group Manager for multi-client delivery and stakeholder management.', tags: ['Transition', 'Stakeholders'] },
+];
+
 export const metrics = [
   { value: '12+', label: 'years in data & analytics' },
   { value: '9,800+', label: 'manual hours automated away each year' },

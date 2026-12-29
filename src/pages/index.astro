@@ -1,7 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { profile, summary, metrics, experience, flagship, projects, claudeWorkflow, skills, education, awards } from '../data/profile';
+import { profile, heroSkills, summary, metrics, experience, flagship, projects, claudeWorkflow, skills, education, awards } from '../data/profile';
 const cv = '/Harish_Chandran_CV.pdf';
+const icons: Record<string, string> = {
+  db: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  spark: '<path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>',
+  code: '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>',
+  shield: '<path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+  people: '<circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><circle cx="17.5" cy="7" r="2.5"/><path d="M17 13c2.8 0 5 2.2 5 5"/>',
+};
 ---
 <Base
   title="Harish Chandran · Data & AI"
@@ -38,15 +46,15 @@ const cv = '/Harish_Chandran_CV.pdf';
           <a class="btn" href={`mailto:${profile.email}`}>Email</a>
         </div>
       </div>
-      <div class="visual" aria-label="Two sides of my work: enterprise automation and AI products">
-        <div class="phone"><img src="/projects/sous-e-04.jpg" width="560" height="1218" alt="Sous-e app: logging a meal by photographing the plate" fetchpriority="high" /></div>
-        <div class="tagai">Sous-e: an AI cooking app I built with Claude Code</div>
-        <div class="chart">
-          <b>9,800+ hrs</b>
-          <small>of manual reporting automated each year</small>
-          <div class="bar"><span>WNS</span><i style="width:100%"></i></div>
-          <div class="bar"><span>Vodafone</span><i class="dim" style="width:22.5%"></i></div>
-        </div>
+      <div class="skillgrid" aria-label="Core strengths">
+        {heroSkills.map((k) => (
+          <div class="sk">
+            <svg viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k.icon]} />
+            <h3>{k.title}</h3>
+            <p>{k.text}</p>
+            <div class="mini">{k.tags.map((t) => <span>{t}</span>)}</div>
+          </div>
+        ))}
       </div>
     </div>
   </header>
