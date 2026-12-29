@@ -11,7 +11,6 @@ const contact = [
   [profile.email, `mailto:${profile.email}`],
   [profile.phone, `tel:${profile.phone.replace(/\s/g, '')}`],
   [profile.portfolio, `https://${profile.portfolio}`],
-  ['github.com/haranboy', profile.github],
   profile.linkedin && [profile.linkedin.replace(/^https?:\/\/(www\.)?/, ''), profile.linkedin],
 ].filter(Boolean) as string[][];
 const aiProjects = [
@@ -82,7 +81,7 @@ const aiProjects = [
 
   <h2>AI &amp; personal projects</h2>
   {aiProjects.map((p) => <div class="proj"><b>{p.name}.</b> {p.text}</div>)}
-  <p style="color:#555">Portfolio, screenshots and code: {profile.portfolio} and github.com/haranboy</p>
+  <p style="color:#555">Portfolio and screenshots: <a href={`https://${profile.portfolio}`} style="color:#1d5fd1">{profile.portfolio}</a></p>
 
   <div class="two">
     <div>
