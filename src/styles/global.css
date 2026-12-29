@@ -50,7 +50,7 @@ nav .links a:hover{color:var(--ink)}
 .stats{display:grid;gap:0;background:rgb(255 255 255/.75);border:1px solid var(--line);border-radius:20px;padding:6px 26px;box-shadow:0 10px 30px rgb(15 23 32/.06)}
 .stat{display:grid;grid-template-columns:minmax(0,3.9em) minmax(0,1fr);font-size:clamp(34px,4.4vw,52px);align-items:center;gap:18px;padding:20px 0}
 .stat+.stat{border-top:1px solid var(--line)}
-.stat b{font-size:1em;white-space:nowrap;text-align:center;line-height:1;font-weight:800;color:var(--accent)}
+.stat b{font-size:1em;white-space:nowrap;text-align:right;line-height:1;font-weight:800;color:var(--accent)}
 .stat span{color:var(--soft);font-size:16.5px;line-height:1.4}
 .stat{column-gap:20px}
 @media(max-width:460px){.stat{font-size:32px}.stat span{font-size:15px}}
