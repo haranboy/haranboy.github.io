@@ -163,4 +163,13 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
 @keyframes drift2{to{transform:translate(-30vw,-18vh) scale(.9)}}
 @keyframes drift3{to{transform:translate(-18vw,-30vh) scale(1.2)}}
 @keyframes gridpan{to{transform:translate(56px,56px)}}
-@media (prefers-reduced-motion:reduce){.bgfx i{animation:none}}
+.bgfx .star{position:absolute;width:var(--len);height:2px;border-radius:2px;background:linear-gradient(90deg,rgb(29 95 209/0),rgb(29 95 209/.55));opacity:0;transform-origin:right center;animation:shoot var(--dur) linear var(--del) infinite;will-change:transform,opacity}
+.bgfx .star::after{content:'';position:absolute;right:-3px;top:-3px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px rgb(29 95 209/.35),0 0 14px 4px rgb(120 170 255/.6)}
+@keyframes shoot{
+  0%{transform:rotate(145deg) translateX(0);opacity:0}
+  2%{opacity:1}
+  11%{opacity:.9}
+  15%{transform:rotate(145deg) translateX(95vmax);opacity:0}
+  100%{transform:rotate(145deg) translateX(95vmax);opacity:0}
+}
+@media (prefers-reduced-motion:reduce){.bgfx i{animation:none}.bgfx .star{display:none}}
