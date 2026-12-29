@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build && rm -rf dist/cv dist/cv.html",
     "preview": "astro preview",
-    "cv": "node scripts/cv-pdf.mjs"
+    "cv": "node scripts/cv-pdf.mjs",
+    "deploy": "sh scripts/deploy.sh"
   },
   "dependencies": {
     "astro": "^7.5.4"
