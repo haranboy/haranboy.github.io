@@ -15,7 +15,7 @@ export const profile = {
   linkedin: '', // e.g. https://www.linkedin.com/in/your-handle
   github: 'https://github.com/haranboy',
   portfolio: 'haranboy.github.io',
-  photo: '', // e.g. /photo.jpg: Gulf CVs usually carry a professional headshot
+  photo: '/photo.jpg', // e.g. /photo.jpg: Gulf CVs usually carry a professional headshot
   // Gulf CV personal line: leave blank to hide
   nationality: '',
   visa: '',
