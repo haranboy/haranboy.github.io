@@ -50,50 +50,53 @@ const icons: Record<string, string> = {
           <a class="btn" href={`mailto:${profile.email}`}>Email</a>
         </div>
       </div>
-      <div class="deck" id="deck">
-        <div class="deckbar">
-          <div class="tabs" role="tablist" aria-label="Highlights">
-            <button type="button" role="tab" id="tab-0" aria-selected="true" data-i="0">Skills</button>
-            <button type="button" role="tab" id="tab-1" aria-selected="false" data-i="1">Projects</button>
-          </div>
-          <div class="arrows">
-            <button type="button" id="prev" aria-label="Previous">‹</button>
-            <button type="button" id="next" aria-label="Next">›</button>
-          </div>
-        </div>
-        <div class="track" id="track">
-          <div class="slide on" aria-labelledby="tab-0">
-            <div class="skillgrid">
-              {heroSkills.map((k) => (
-                <div class="sk">
-                  <svg viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k.icon]} />
-                  <h3>{k.title}</h3>
-                  <p>{k.text}</p>
-                  <div class="mini">{k.tags.map((t) => <span>{t}</span>)}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div class="slide" aria-labelledby="tab-1">
-            <div class="skillgrid">
-              {heroProjects.map((k) => (
-                <a class="sk" href={k.href}>
-                  <svg viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k.icon]} />
-                  <h3>{k.title} <span class="go">→</span></h3>
-                  <p>{k.text}</p>
-                  <div class="mini">{k.tags.map((t) => <span>{t}</span>)}</div>
-                </a>
-              ))}
-            </div>
-          </div>
-        </div>
+      <div class="stats" aria-label="Key figures">
+        {metrics.map((m) => <div class="stat"><b>{m.value}</b><span>{m.label}</span></div>)}
       </div>
     </div>
   </header>
 
-  <section class="band metrics" aria-label="Key figures">
+  <section class="band highlights" id="highlights">
     <div class="wrap">
-      {metrics.map((m) => <div><b>{m.value}</b><span>{m.label}</span></div>)}
+      <h2>Skills &amp; projects at a glance</h2>
+        <div class="deck" id="deck">
+          <div class="deckbar">
+            <div class="tabs" role="tablist" aria-label="Highlights">
+              <button type="button" role="tab" id="tab-0" aria-selected="true" data-i="0">Skills</button>
+              <button type="button" role="tab" id="tab-1" aria-selected="false" data-i="1">Projects</button>
+            </div>
+            <div class="arrows">
+              <button type="button" id="prev" aria-label="Previous">‹</button>
+              <button type="button" id="next" aria-label="Next">›</button>
+            </div>
+          </div>
+          <div class="track" id="track">
+            <div class="slide on" aria-labelledby="tab-0">
+              <div class="skillgrid">
+                {heroSkills.map((k) => (
+                  <div class="sk">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k.icon]} />
+                    <h3>{k.title}</h3>
+                    <p>{k.text}</p>
+                    <div class="mini">{k.tags.map((t) => <span>{t}</span>)}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div class="slide" aria-labelledby="tab-1">
+              <div class="skillgrid">
+                {heroProjects.map((k) => (
+                  <a class="sk" href={k.href}>
+                    <svg viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k.icon]} />
+                    <h3>{k.title} <span class="go">→</span></h3>
+                    <p>{k.text}</p>
+                    <div class="mini">{k.tags.map((t) => <span>{t}</span>)}</div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
     </div>
   </section>
 
