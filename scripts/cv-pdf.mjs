@@ -23,7 +23,7 @@ try {
   <div style="font-size:84px;font-weight:800;line-height:1;color:#0f1720">Harish Chandran</div>
   <div style="font-size:34px;font-weight:500;margin-top:20px;color:#0f1720">Decision Scientist &amp; AI-Enabled Analytics Lead</div>
   <div style="font-size:26px;margin-top:26px;color:#4d5866">12+ yrs · Insurance &amp; finance · Power BI · SQL · Python · LLMs</div></div>
-  <img src="http://localhost:${port}/projects/sous-e-04.jpg" style="width:250px;border:9px solid #111;border-radius:36px;margin:120px 80px 0 0;transform:rotate(-4deg)">
+  <img src="http://localhost:${port}/photo.jpg" style="width:330px;height:330px;object-fit:cover;object-position:50% 20%;border-radius:50%;border:10px solid #fff;box-shadow:0 0 0 2px #d9e0ea,0 20px 40px rgb(15 23 32/.15);margin-right:90px">
   </body></html>`, { waitUntil: 'networkidle' });
   await og.screenshot({ path: 'public/og.png' });
   await browser.close();
