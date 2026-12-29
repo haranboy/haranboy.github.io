@@ -47,6 +47,22 @@ nav .links a:hover{color:var(--ink)}
 .hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin:18px 0 12px}
 .hero .lead{font-size:18px;color:var(--soft)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.deck{min-width:0}
+.deckbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.tabs{display:flex;gap:4px;padding:4px;background:rgb(29 95 209/.08);border-radius:999px}
+.tabs button,.arrows button{font:inherit;font-weight:700;border:0;cursor:pointer;min-height:40px;border-radius:999px;color:var(--soft);background:transparent;padding:0 18px}
+.tabs button[aria-selected=true]{background:#fff;color:var(--accent);box-shadow:0 2px 8px rgb(15 23 32/.1)}
+.arrows{display:flex;gap:6px}
+.arrows button{width:44px;padding:0;font-size:22px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding:4px 2px 12px}
+.track::-webkit-scrollbar{display:none}
+.slide{scroll-snap-align:start;perspective:1200px;padding-inline:2px}
+.slide.on .sk{animation:flipin .7s cubic-bezier(.2,.7,.2,1) backwards}
+.slide.on .sk:nth-child(2){animation-delay:.08s}.slide.on .sk:nth-child(3){animation-delay:.16s}.slide.on .sk:nth-child(4){animation-delay:.24s}.slide.on .sk:nth-child(5){animation-delay:.32s}.slide.on .sk:nth-child(6){animation-delay:.4s}
+@keyframes flipin{from{transform:rotateY(-80deg);opacity:0}}
+a.sk{text-decoration:none;color:inherit;display:block}
+.sk .go{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.slide.on .sk{animation:none}}
 .skillgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .sk{background:rgb(255 255 255/.82);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 8px 22px rgb(15 23 32/.06);transition:transform .2s,box-shadow .2s}
 .sk:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgb(29 95 209/.14)}

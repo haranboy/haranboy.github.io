@@ -38,6 +38,15 @@ export const heroSkills = [
   { icon: 'people', title: 'Team leadership', text: 'Group Manager for multi-client delivery and stakeholder management.', tags: ['Transition', 'Stakeholders'] },
 ];
 
+export const heroProjects = [
+  { icon: 'phone', title: 'Sous-e', text: 'AI cooking app for iOS and Android: meal plans, calories from a plate photo, grocery ordering.', tags: ['React Native', 'Firebase', 'Gemini'], href: '#sous-e' },
+  { icon: 'chip', title: 'Mistral 7B fine-tune', text: 'Taught an open LLM to write cooking steps, using 4-bit QLoRA training.', tags: ['QLoRA', 'PEFT', 'Hugging Face'], href: '#projects' },
+  { icon: 'mic', title: 'Recipe Transcriber', text: 'Turns a YouTube cooking video into ingredients and numbered steps.', tags: ['Whisper', 'Gemini', 'Streamlit'], href: '#projects' },
+  { icon: 'pulse', title: 'Lung cancer predictor', text: 'Random-forest risk model with 90.4% accuracy on held-out data.', tags: ['scikit-learn', 'Streamlit'], href: '#projects' },
+  { icon: 'shield', title: 'Lloyd’s Tax BDX tool', text: 'Technical lead on a tool that processes tax bordereaux for the Lloyd’s market.', tags: ['Insurance', 'Automation'], href: '#experience' },
+  { icon: 'db', title: 'Azure analytics', text: 'Data Factory and Databricks pipelines feeding Power BI for insurance clients.', tags: ['ADF', 'Databricks', 'Power BI'], href: '#projects' },
+];
+
 export const metrics = [
   { value: '12+', label: 'years in data & analytics' },
   { value: '9,800+', label: 'manual hours automated away each year' },
