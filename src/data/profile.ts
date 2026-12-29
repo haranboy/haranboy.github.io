@@ -25,14 +25,14 @@ export const profile = {
 
 export const summary = [
   'Data analytics leader with 12+ years across WNS, Vodafone, Tesco and Oracle, currently Group Manager leading financial-analytics and reporting programmes for multiple insurance clients, including the Lloyd’s market.',
-  'Builds Azure data solutions (Data Factory, Databricks), Power BI and Cognos reporting, and VBA/Python/SQL automation that has removed 9,800+ manual hours a year.',
+  'Builds Power BI, Cognos and Google Analytics dashboards, SQL and Firebase data models, and VBA/Python automation that has removed 9,800+ manual hours a year.',
   'Hands-on with GenAI: fine-tuned Mistral 7B with QLoRA, built a Whisper + Gemini transcription app, and designed and shipped Sous-e, a full iOS/Android product, using Claude Code as an engineering partner.',
 ];
 
 export const heroSkills = [
-  { icon: 'db', title: 'Azure data engineering', text: 'Data Factory pipelines and Databricks notebooks that replace manual data prep.', tags: ['ADF', 'Databricks', 'SQL'] },
-  { icon: 'chart', title: 'BI & dashboards', text: 'Interactive reporting for insurance and finance leadership.', tags: ['Power BI', 'Cognos', 'Excel'] },
+  { icon: 'chart', title: 'BI & dashboards', text: 'Interactive reporting for insurance and finance leadership, plus product analytics for app usage.', tags: ['Power BI', 'Google Analytics', 'Cognos', 'Excel'] },
   { icon: 'spark', title: 'GenAI & LLMs', text: 'Fine-tuned Mistral 7B with QLoRA, and built Whisper and Gemini pipelines.', tags: ['QLoRA', 'Gemini', 'Claude Code'] },
+  { icon: 'db', title: 'Databases', text: 'SQL for enterprise reporting, and Firebase / Firestore with security rules for live apps.', tags: ['SQL', 'Firebase', 'Firestore'] },
   { icon: 'code', title: 'Automation', text: 'Python, SQL and VBA tooling that saves 9,800+ hours a year.', tags: ['Python', 'VBA', 'SQL'] },
   { icon: 'shield', title: 'Insurance domain', text: 'Lloyd’s market, Tax BDX processing and financial-analytics transitions.', tags: ['Lloyd’s', 'BDX', 'Finance'] },
   { icon: 'people', title: 'Team leadership', text: 'Group Manager for multi-client delivery and stakeholder management.', tags: ['Transition', 'Stakeholders'] },
@@ -44,7 +44,7 @@ export const heroProjects = [
   { icon: 'mic', title: 'Recipe Transcriber', text: 'Turns a YouTube cooking video into ingredients and numbered steps.', tags: ['Whisper', 'Gemini', 'Streamlit'], href: '#projects' },
   { icon: 'pulse', title: 'Lung cancer predictor', text: 'Random-forest risk model with 90.4% accuracy on held-out data.', tags: ['scikit-learn', 'Streamlit'], href: '#projects' },
   { icon: 'shield', title: 'Lloyd’s Tax BDX tool', text: 'Technical lead on a tool that processes tax bordereaux for the Lloyd’s market.', tags: ['Insurance', 'Automation'], href: '#experience' },
-  { icon: 'db', title: 'Azure analytics', text: 'Data Factory and Databricks pipelines feeding Power BI for insurance clients.', tags: ['ADF', 'Databricks', 'Power BI'], href: '#projects' },
+  { icon: 'chart', title: 'Sous-e analytics console', text: 'Owner dashboard for users, subscriptions and installs, with feature usage from Google Analytics.', tags: ['Firebase', 'Google Analytics', 'React'], href: '#sous-e' },
 ];
 
 export const metrics = [
@@ -68,7 +68,7 @@ export const experience: Job[] = [
         points: [
           'Lead reporting and analytics delivery for multiple insurance clients: requirements, report transition and steady-state service.',
           'Ran the end-to-end transition of an insurance client’s Financial Analytics process and stabilised it into a predictable reporting cycle.',
-          'Implement Azure data solutions with Azure Data Factory and Databricks to replace manual data preparation.',
+          'Introduced Azure Data Factory and Databricks pipelines to cut manual data preparation.',
         ],
       },
       {
@@ -155,7 +155,7 @@ export const flagship = {
     'Two web consoles built in React + Vite: owner analytics and customer support tickets.',
     '950+ commits since March 2026, and a library of 1,100+ recipe images.',
   ],
-  stack: ['React Native', 'Expo', 'Firebase', 'Cloud Functions', 'Gemini API', 'Swift', 'React', 'Vite', 'Claude Code'],
+  stack: ['React Native', 'Expo', 'Firebase', 'Google Analytics', 'Cloud Functions', 'Gemini API', 'Swift', 'React', 'Vite', 'Claude Code'],
   shots: [
     { src: '/projects/sous-e-01.jpg', alt: 'Sous-e home screen with recipes picked for the user' },
     { src: '/projects/sous-e-04.jpg', alt: 'Logging a meal by photographing the plate' },
@@ -208,9 +208,9 @@ export const projects: Project[] = [
     points: [
       'Lloyd’s Tax BDX processing tool (technical lead).',
       'Insurance Financial Analytics transition, from first requirements to steady state.',
-      'Azure Data Factory and Databricks pipelines feeding Power BI reporting.',
+      'Power BI reporting, with some Azure Data Factory and Databricks pipelines behind it.',
     ],
-    stack: ['Azure Data Factory', 'Databricks', 'Power BI', 'SQL', 'VBA'],
+    stack: ['Power BI', 'SQL', 'VBA', 'Azure'],
   },
 ];
 
@@ -222,8 +222,8 @@ export const claudeWorkflow = [
 ];
 
 export const skills = [
-  { group: 'Analytics & BI', items: ['Power BI', 'Advanced Excel', 'Interactive dashboards', 'IBM Cognos Analytics', 'Salesforce reports', 'Business Objects'] },
-  { group: 'Data engineering', items: ['Azure Data Factory', 'Databricks', 'SQL', 'Firebase / Firestore'] },
+  { group: 'Analytics & BI', items: ['Power BI', 'Google Analytics', 'Advanced Excel', 'Interactive dashboards', 'IBM Cognos Analytics', 'Salesforce reports', 'Business Objects'] },
+  { group: 'Databases', items: ['SQL', 'Firebase / Firestore', 'Azure Data Factory (working knowledge)', 'Databricks (working knowledge)'] },
   { group: 'AI & ML', items: ['LLM fine-tuning (QLoRA)', 'Prompt design', 'Gemini & Whisper APIs', 'Supervised ML', 'Claude Code'] },
   { group: 'Programming', items: ['Python', 'SQL', 'VBA', 'JavaScript / React Native'] },
   { group: 'Domain', items: ['Insurance', 'Lloyd’s market', 'Financial analytics', 'Process transition', 'Stakeholder management'] },

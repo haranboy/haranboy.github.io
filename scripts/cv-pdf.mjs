@@ -22,7 +22,7 @@ try {
   <div style="padding:0 70px;flex:1"><div style="font-size:24px;font-weight:500;color:#1d5fd1;margin-bottom:22px">● Open to roles in Dubai / UAE</div>
   <div style="font-size:84px;font-weight:800;line-height:1;color:#0f1720">Harish Chandran</div>
   <div style="font-size:34px;font-weight:500;margin-top:20px;color:#0f1720">Decision Scientist &amp; AI-Enabled Analytics Lead</div>
-  <div style="font-size:26px;margin-top:26px;color:#4d5866">12+ yrs · Insurance &amp; finance · Azure · Power BI · Python · LLMs</div></div>
+  <div style="font-size:26px;margin-top:26px;color:#4d5866">12+ yrs · Insurance &amp; finance · Power BI · SQL · Python · LLMs</div></div>
   <img src="http://localhost:${port}/projects/sous-e-04.jpg" style="width:250px;border:9px solid #111;border-radius:36px;margin:120px 80px 0 0;transform:rotate(-4deg)">
   </body></html>`, { waitUntil: 'networkidle' });
   await og.screenshot({ path: 'public/og.png' });
