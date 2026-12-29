@@ -19,7 +19,7 @@ try {
   await og.goto(`http://localhost:${port}/`, { waitUntil: 'networkidle' });
   await og.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;800&display=swap" rel="stylesheet"></head>
   <body style="margin:0;width:1200px;height:630px;background:#ffffff;font-family:'Schibsted Grotesk',sans-serif;display:flex;align-items:center;overflow:hidden">
-  <div style="padding:0 70px;flex:1"><div style="font-size:24px;font-weight:500;color:#1d5fd1;margin-bottom:22px">● Open to roles in Dubai / UAE</div>
+  <div style="padding:0 70px;flex:1"><div style="font-size:24px;font-weight:500;color:#0f7a52;margin-bottom:22px">● Open to roles in Dubai / UAE</div>
   <div style="font-size:84px;font-weight:800;line-height:1;color:#0f1720">Harish Chandran</div>
   <div style="font-size:34px;font-weight:500;margin-top:20px;color:#0f1720">Decision Scientist &amp; AI-Enabled Analytics Lead</div>
   <div style="font-size:26px;margin-top:26px;color:#4d5866">12+ yrs · Insurance &amp; finance · Power BI · SQL · Python · LLMs</div></div>
