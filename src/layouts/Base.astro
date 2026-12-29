@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+import { profile, site } from '../data/profile';
+interface Props { title: string; description: string; path?: string }
+const { title, description, path = '/' } = Astro.props;
+const url = new URL(path, site).href;
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profile.name,
+  jobTitle: profile.headline,
+  url: site,
+  email: `mailto:${profile.email}`,
+  sameAs: [profile.github, profile.linkedin].filter(Boolean),
+  knowsAbout: ['Data analytics', 'Power BI', 'Azure Data Factory', 'Databricks', 'Python', 'SQL', 'LLM fine-tuning', 'Generative AI'],
+};
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={url} />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={url} />
+  <meta property="og:image" content={new URL('/og.png', site).href} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json" set:html={JSON.stringify(person)} />
+</head>
+<body>
+  <slot />
+</body>
+</html>

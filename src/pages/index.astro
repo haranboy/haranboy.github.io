@@ -1,0 +1,169 @@
+---
+import Base from '../layouts/Base.astro';
+import { profile, summary, metrics, experience, flagship, projects, claudeWorkflow, skills, education, awards } from '../data/profile';
+const cv = '/Harish_Chandran_CV.pdf';
+---
+<Base
+  title="Harish Chandran · Data & AI"
+  description="Harish Chandran: Decision Scientist and AI-enabled analytics lead with 12+ years in insurance and financial analytics. Azure, Power BI, Python, SQL and LLMs. Open to roles in Dubai and the UAE."
+>
+  <nav aria-label="Sections">
+    <div class="wrap">
+      <a class="me" href="#top">Harish Chandran</a>
+      <div class="links">
+        <a href="#experience">Experience</a>
+        <a href="#sous-e">Sous-e</a>
+        <a href="#projects">Projects</a>
+        <a href="#claude">Building with Claude</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn solid" href={cv} download>CV</a>
+    </div>
+  </nav>
+
+  <header class="band hero" id="top">
+    <div class="wrap">
+      <div>
+        <div class="status">{profile.relocation}</div>
+        <h1>{profile.name}</h1>
+        <p class="role">{profile.headline}</p>
+        <p class="lead">{profile.tagline}</p>
+        <div class="actions">
+          <a class="btn solid" href={cv} download>Download CV (PDF)</a>
+          <a class="btn" href={profile.github} rel="me">GitHub</a>
+          {profile.linkedin && <a class="btn" href={profile.linkedin} rel="me">LinkedIn</a>}
+          <a class="btn" href={`mailto:${profile.email}`}>Email</a>
+        </div>
+      </div>
+      <div class="visual" aria-label="Two sides of my work: enterprise automation and AI products">
+        <div class="phone"><img src="/projects/sous-e-04.jpg" width="560" height="1218" alt="Sous-e app: logging a meal by photographing the plate" fetchpriority="high" /></div>
+        <div class="tagai">Sous-e: an AI cooking app I built with Claude Code</div>
+        <div class="chart">
+          <b>9,800+ hrs</b>
+          <small>of manual reporting automated each year</small>
+          <div class="bar"><span>WNS</span><i style="width:100%"></i></div>
+          <div class="bar"><span>Vodafone</span><i class="dim" style="width:22.5%"></i></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="band metrics" aria-label="Key figures">
+    <div class="wrap">
+      {metrics.map((m) => <div><b>{m.value}</b><span>{m.label}</span></div>)}
+    </div>
+  </section>
+
+  <section class="band about">
+    <div class="wrap split">
+      <h2>Analytics leader who ships</h2>
+      <div>{summary.map((s) => <p>{s}</p>)}</div>
+    </div>
+  </section>
+
+  <section class="band" id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      {experience.map((j) => (
+        <article class="job">
+          <div><h3>{j.company}</h3><span class="soft">{j.place}</span></div>
+          <div>
+            {j.roles.map((r) => (
+              <div class="role-row">
+                <header><strong>{r.title}</strong><span class="soft">{r.dates}</span></header>
+                <ul>{r.points.map((p) => <li>{p}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="band flag" id="sous-e">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <h2>{flagship.name}</h2>
+          <div class="kind">{flagship.kind}</div>
+          <p>{flagship.blurb}</p>
+          <ul class="tags">{flagship.stack.map((s) => <li>{s}</li>)}</ul>
+        </div>
+        <ul>{flagship.points.map((p) => <li>{p}</li>)}</ul>
+      </div>
+      <div class="shots">
+        {flagship.shots.map((s) => <img src={s.src} alt={s.alt} width="560" height="1218" loading="lazy" />)}
+      </div>
+      <p class="note soft">{flagship.note}</p>
+    </div>
+  </section>
+
+  <section class="band" id="projects">
+    <div class="wrap">
+      <h2>More projects</h2>
+      <div class="cards">
+        {projects.map((p) => (
+          <article class="card">
+            <div class="kind">{p.kind}</div>
+            <h3>{p.name}</h3>
+            <p>{p.blurb}</p>
+            <ul>{p.points.map((x) => <li>{x}</li>)}</ul>
+            <div class="foot">
+              <ul class="tags">{p.stack.map((s) => <li>{s}</li>)}</ul>
+              {p.link ? <a href={p.link.href}>{p.link.text} →</a> : p.note && <span class="soft">{p.note}</span>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="claude">
+    <div class="wrap">
+      <div class="split" style="margin-bottom:32px">
+        <h2 style="margin:0">How I build with Claude</h2>
+        <p style="font-size:18px">I use Claude Code as an engineering partner, not an autocomplete. That is how one analyst built and shipped a production app with a native widget, a cloud back end and two admin consoles, while still in a full-time leadership role.</p>
+      </div>
+      <div class="steps">
+        {claudeWorkflow.map((s) => <div><b>{s.step}</b><p>{s.text}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        {skills.map((g) => <div><h3>{g.group}</h3><ul>{g.items.map((i) => <li>{i}</li>)}</ul></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap creds">
+      <div>
+        <h2>Recognition</h2>
+        {awards.map((a) => <div class="item"><span><strong>{a.title}</strong><br /><span class="soft">{a.org}</span></span><span>{a.year}</span></div>)}
+      </div>
+      <div>
+        <h2>Education</h2>
+        {education.map((e) => <div class="item"><span><strong>{e.degree}</strong><br /><span class="soft">{e.school}</span></span><span>{e.year}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2>Hiring in Dubai or the UAE?</h2>
+      <p style="font-size:18px">I am open to Lead Analyst, Decision Scientist and AI analytics roles, and ready to relocate.</p>
+      <p><a class="mail" href={`mailto:${profile.email}`}>{profile.email}</a></p>
+      <div class="actions">
+        <a class="btn solid" href={cv} download>Download CV</a>
+        <a class="btn" href={profile.github}>GitHub</a>
+        {profile.linkedin && <a class="btn" href={profile.linkedin}>LinkedIn</a>}
+      </div>
+    </div>
+  </section>
+  <footer>© {new Date().getFullYear()} {profile.name}. Built with Astro and Claude Code.</footer>
+</Base>

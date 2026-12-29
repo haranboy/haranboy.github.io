@@ -1,0 +1,17 @@
+{
+  "name": "haranboy-portfolio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && rm -rf dist/cv dist/cv.html",
+    "preview": "astro preview",
+    "cv": "node scripts/cv-pdf.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.5.4"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
