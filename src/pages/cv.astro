@@ -61,7 +61,7 @@ const aiProjects = [
       <h1>{profile.name}</h1>
       <div class="role">{profile.headline}</div>
       <div class="line">{contact.map(([t, h]) => <span><a href={h}>{t}</a></span>)}</div>
-      <div class="line"><span>{profile.location}</span><span><b>{profile.relocation}</b></span>{personal.map(([k, v]) => <span>{k}: {v}</span>)}</div>
+      <div class="line"><span>{profile.location}</span>{personal.map(([k, v]) => <span>{k}: {v}</span>)}</div>
     </div>
   </header>
 

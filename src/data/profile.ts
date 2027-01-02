@@ -9,7 +9,7 @@ export const profile = {
   tagline:
     '12+ years turning insurance, finance and operations data into reporting that runs itself. Now shipping AI products end to end with Claude.',
   location: 'Bangalore, India',
-  relocation: 'Open to relocate to Dubai / UAE',
+  status: 'Looking for a new role',
   email: 'harish.chan2188@gmail.com',
   phone: '+91 97422 44369', // shown on the CV only, never on the website
   linkedin: '', // e.g. https://www.linkedin.com/in/your-handle
